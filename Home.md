@@ -11,4 +11,6 @@ MIDI Clock Divider Features:
 * Send a MIDI Stop or Start message to each connected device using a pushbutton
 * Three 5V analog triggers for connection to Eurorack modules
 * Eurorack outputs can be customized
-* Several options for filtering and quantizing of MIDI Start/Stop messages
+* Several options for filtering and quantizing of MIDI Start/Stop messages<br>
+Functional Diagram<br>
+![](https://github.com/VoluteModular/MidiClockDivider/blob/main/Diagram.svg)
